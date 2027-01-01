@@ -6,6 +6,7 @@ import SectionMark from './SectionMark';
 
 const PH = '184, 255, 198';
 const INSTAGRAM = 'https://www.instagram.com/tda.official__/';
+const EMAIL = 'minhyuk@acornriver.work';
 
 /** A standby trace: a quiet line that gathers into a pulse now and then. */
 const Standby = () => {
@@ -122,14 +123,19 @@ const Return = () => (
                 <span className="break-all">@tda.official__</span>
                 <ArrowUpRight className="shrink-0 w-[6vw] h-[6vw] md:w-[4vw] md:h-[4vw] transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" strokeWidth={1} />
             </a>
-            <p className="mt-6 font-mono text-[11px] md:text-xs uppercase tracking-[0.22em] text-dim">
-                Follow for the next signal
-            </p>
+            <div className="mt-6 flex flex-col sm:flex-row gap-3 sm:justify-between font-mono text-[11px] md:text-xs tracking-[0.22em] text-dim">
+                <span className="uppercase">Follow for the next signal</span>
+                <span>
+                    <span className="uppercase">Contact</span>&nbsp;&nbsp;
+                    <a href={`mailto:${EMAIL}`} className="text-white/80 hover:text-accent transition-colors">{EMAIL}</a>
+                </span>
+            </div>
         </Reveal>
 
         <footer className="mt-40 md:mt-56 pt-6 border-t border-white/10 flex flex-col md:flex-row gap-4 justify-between font-mono text-[10px] md:text-[11px] uppercase tracking-[0.22em] text-dim">
             <span className="text-accent">— Stand by<span className="animate-blink">_</span></span>
             <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">Instagram</a>
+            <a href={`mailto:${EMAIL}`} className="normal-case hover:text-accent transition-colors">{EMAIL}</a>
             <span>© 2027 TDA</span>
         </footer>
     </section>

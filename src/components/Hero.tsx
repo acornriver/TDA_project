@@ -34,9 +34,14 @@ const Hero = () => (
         </div>
 
         <div className="relative grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
-            <motion.p {...fade(3.2)} className="md:col-span-7 font-sans font-light text-3xl md:text-6xl leading-[1.12] text-white break-keep">
-                새해 복 많이<br />받으세요.
-            </motion.p>
+            <motion.div {...fade(3.2)} className="md:col-span-7 space-y-5 md:space-y-7">
+                <p className="font-sans font-light text-3xl md:text-6xl leading-[1.12] text-white break-keep">
+                    새해 복 많이<br />받으세요.
+                </p>
+                <p className="font-sans font-light text-base md:text-xl leading-relaxed text-white/60 break-keep max-w-xl">
+                    TDA는 보이지 않는 것을 신호로 옮기는 서울의 미디어 아트 콜렉티브입니다.
+                </p>
+            </motion.div>
             <motion.div {...fade(3.6)} className="md:col-span-5 md:text-right font-mono text-[11px] uppercase tracking-[0.22em] text-dim space-y-1">
                 <p className="text-white/80">Two new signals, one collective</p>
                 <p className="[@media(pointer:fine)]:block hidden">Click anywhere to celebrate ✦</p>
