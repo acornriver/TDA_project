@@ -3,8 +3,8 @@ import Reveal from './Reveal';
 import SectionMark from './SectionMark';
 
 const Statement = () => (
-    <section data-ch="01" data-label="Statement" className="relative px-6 md:px-9 py-28 md:py-44">
-        <SectionMark ch="01" label="Statement" meta="Who we are" />
+    <section data-ch="02" data-label="Statement" className="relative px-6 md:px-9 py-28 md:py-44">
+        <SectionMark ch="02" label="Statement" meta="Who we are" />
 
         <div className="-mx-2 md:-mx-4">
             <Beam text="STAND OUT." intensity={1.1} />

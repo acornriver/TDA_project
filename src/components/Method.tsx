@@ -10,8 +10,8 @@ const rows = [
 ];
 
 const Method = () => (
-    <section data-ch="02" data-label="Method" className="relative px-6 md:px-9 py-28 md:py-44">
-        <SectionMark ch="02" label="Method" meta="One pair of hands" />
+    <section data-ch="03" data-label="Method" className="relative px-6 md:px-9 py-28 md:py-44">
+        <SectionMark ch="03" label="Method" meta="One pair of hands" />
 
         <Reveal className="max-w-4xl mb-16 md:mb-24">
             <p className="font-sans font-light text-2xl md:text-4xl leading-snug text-white break-keep">
@@ -24,7 +24,7 @@ const Method = () => (
             {rows.map((r, i) => (
                 <div key={r.word} className="relative border-t border-white/10">
                     <div className="flex justify-between items-center pt-3 font-mono text-[11px] uppercase tracking-[0.22em] text-dim">
-                        <span>02.{i + 1}</span>
+                        <span>03.{i + 1}</span>
                         <span className="text-white/80 normal-case tracking-normal font-sans font-light text-sm md:text-lg">{r.line}</span>
                     </div>
                     <div className="-mx-2 md:-mx-4">

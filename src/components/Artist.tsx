@@ -3,8 +3,8 @@ import Reveal from './Reveal';
 import SectionMark from './SectionMark';
 
 const Artist = () => (
-    <section data-ch="03" data-label="Founder" className="relative px-6 md:px-9 py-24 md:py-32">
-        <SectionMark ch="03" label="Founder" />
+    <section data-ch="04" data-label="Founder" className="relative px-6 md:px-9 py-24 md:py-32">
+        <SectionMark ch="04" label="Founder" />
 
         <Reveal className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 items-baseline">
             <p className="md:col-span-4 font-sans font-light text-4xl md:text-6xl leading-none text-accent">

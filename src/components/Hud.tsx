@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { pad, useCountdown } from '../lib/deadline';
+import { pad, useSeoulClock } from '../lib/clock';
 import Logo from './Logo';
 
 const Corner = ({ pos }: { pos: string }) => (
@@ -7,9 +7,9 @@ const Corner = ({ pos }: { pos: string }) => (
 );
 
 const Hud = () => {
-    const [ch, setCh] = useState({ ch: '00', label: 'Signal' });
+    const [ch, setCh] = useState({ ch: '00', label: 'New year' });
     const xy = useRef<HTMLSpanElement>(null);
-    const { d, h, m, s } = useCountdown();
+    const { date, time } = useSeoulClock();
 
     useEffect(() => {
         const els = Array.from(document.querySelectorAll<HTMLElement>('[data-ch]'));
@@ -58,8 +58,9 @@ const Hud = () => {
                     <span className="mx-3 text-white/20">/</span>
                     {ch.label}
                 </span>
-                <a href="#apply" className="pointer-events-auto border border-accent/60 text-accent px-3 py-1.5 hover:bg-accent hover:text-black transition-colors">
-                    Apply →
+                <a href="#next" className="pointer-events-auto border border-accent/60 text-accent px-3 py-1.5 hover:bg-accent hover:text-black transition-colors">
+                    <span className="inline-block w-1.5 h-1.5 mr-2 -mt-0.5 align-middle bg-accent animate-blink" />
+                    Stand by
                 </a>
             </div>
 
@@ -68,7 +69,7 @@ const Hud = () => {
                 <span className="[@media(pointer:fine)]:hidden">CH {ch.ch}</span>
                 <span className="hidden md:inline">Media art collective · Seoul</span>
                 <span>
-                    T−<span className="text-accent">{d}</span>D {pad(h)}:{pad(m)}:{pad(s)}
+                    {date} <span className="text-accent">KST {time}</span>
                 </span>
             </div>
         </div>
