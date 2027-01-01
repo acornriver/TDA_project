@@ -3,11 +3,9 @@ import Lenis from 'lenis';
 import Hud from './components/Hud';
 import Crosshair from './components/Crosshair';
 import Hero from './components/Hero';
-import Statement from './components/Statement';
-import Method from './components/Method';
-import Artist from './components/Artist';
-import OpenCall from './components/OpenCall';
-import Apply from './components/Apply';
+import Ticker from './components/Ticker';
+import Result from './components/Result';
+import Return from './components/Return';
 
 function App() {
   useEffect(() => {
@@ -42,11 +40,9 @@ function App() {
 
       <main className="relative z-10">
         <Hero />
-        <Statement />
-        <Method />
-        <Artist />
-        <OpenCall />
-        <Apply />
+        <Ticker />
+        <Result />
+        <Return />
       </main>
     </div>
   );
