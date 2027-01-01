@@ -3,9 +3,6 @@ import Lenis from 'lenis';
 import Hud from './components/Hud';
 import Crosshair from './components/Crosshair';
 import Hero from './components/Hero';
-import Statement from './components/Statement';
-import Method from './components/Method';
-import Artist from './components/Artist';
 import Ticker from './components/Ticker';
 import Result from './components/Result';
 import Return from './components/Return';
@@ -45,9 +42,6 @@ function App() {
         <Hero />
         <Ticker />
         <Result />
-        <Statement />
-        <Method />
-        <Artist />
         <Return />
       </main>
     </div>

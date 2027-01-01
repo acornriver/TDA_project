@@ -92,8 +92,8 @@ const Standby = () => {
 };
 
 const Return = () => (
-    <section id="next" data-ch="05" data-label="Stand by" className="relative px-6 md:px-9 pt-28 md:pt-44 pb-24">
-        <SectionMark ch="05" label="Stand by" meta="Next transmission · 2027" />
+    <section id="next" data-ch="02" data-label="Stand by" className="relative px-6 md:px-9 pt-28 md:pt-44 pb-24">
+        <SectionMark ch="02" label="Stand by" meta="Next transmission · 2027" />
 
         <div className="-mx-2 md:-mx-4">
             <Beam text="SEE YOU SOON" intensity={1.4} duration={1.6} />
